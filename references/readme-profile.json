@@ -1,0 +1,129 @@
+{
+  "skill_description": "XXD Panel 511｜Pop Cutout Doodle: keeps the photograph and redraws its subject and objects as a pop cutout-collage doodle on a warm-white ground. Naive sketches and silhouettes cluster in bold black ink lines and solid fills over irregular polygonal flat-colour cutouts, with strokes grazing edges, colour offcuts and angled text patches showing gaps. Vivid high-key photo hues collide with deep black over dominant warm white, centred under an arched title with paired strokes, subtitle and slanted strip, balanced below by exhibit notes and bottom micro-text, with clear margins and ticket-like type in any language (simplified Chinese when used). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-511 or asks for a pop cutout doodle or bold-ink collage from a photo.",
+  "short_description": "波普色片涂鸦：把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇",
+  "zh-CN": {
+    "name": "波普色片涂鸦",
+    "tagline": "把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇。",
+    "look": "上半保留原照片的真实摄影风貌，主体、物件和现场光影都按拍摄时的样子留着。下半换成暖白底色上的波普剪贴涂鸦插画：从照片里提炼出主体和物件，概括成稚拙简笔和剪影聚成拼贴簇，用不规则多边形平涂色片托底，直接在色片上画粗黑墨线和实黑块，笔触偶尔探出色片边缘，并穿插纯色碎切与斜置嵌字贴片、透出底色留隙；色相随照片变化，锁定高调鲜亮基调，以暖白底色为主，有限纯色撞浓黑形成洁净强对比，透出明快俏皮的雀跃感。构图沿中轴对称展开，图簇居中压住重心，上方排弧形主标题配双斜撇、副标与斜切色带，下方用展签注释与底边微字呼应，上下均衡；下半图文与留白大致相当，四周留出清楚页边距、不碰画边，下边只留极窄边隙，天头明显更大，空白处不添装饰。文字不限语种，用到中文时一律写简体，主标题取照片里的物件、动作或地点、不写感悟，副标和贴片上偶衬英文词，字样像票券上的字、跟着照片情绪走，透出轻快的潮流气息。",
+    "traits": [
+      "暖白底与不规则平涂色片",
+      "粗黑墨线与实黑块涂鸦",
+      "纯色碎切与斜置嵌字贴片",
+      "高调鲜亮有限色撞浓黑",
+      "弧形主标题配双斜撇",
+      "中轴展签与票券式排字"
+    ],
+    "good": [
+      "色彩明快、造型好认的植物、食物与日常小物：向日葵、迷你甜筒、彩色积木、草帽墨镜",
+      "神态活泼或带有趣味配件的宠物与人物：戴浴帽的猫、穿亮色裙子的小狗、戴草帽大笑的人",
+      "自带鲜明色块或轮廓清楚的街景与交通工具：彩墙前的自行车、亮色小屋、花田里穿亮色裙子的人",
+      "光线晴朗、能提炼出几样主体和物件的生活与出游照，容易聚成轻快热闹的拼贴簇"
+    ],
+    "poor": [
+      "想保留暗沉低饱和气氛、深色底场、柔和渐变或写实光影的夜景与情绪照",
+      "需要精确还原复杂细节、严谨透视或把下半保留成照片的产品图与建筑测绘",
+      "画面昏暗杂乱、主体和物件混成一团、提炼不出清楚简笔与剪影的照片",
+      "想写长段抒情感悟、去掉粗黑墨线与多边形色片、让图文碰边或在空白处加装饰的需求"
+    ]
+  },
+  "en": {
+    "name": "Pop Cutout Doodle",
+    "tagline": "Redraws your photo as bold black-ink doodles clustered over bright polygonal cutouts on warm white.",
+    "look": "The upper half keeps the photograph as it was taken, with its real light, texture and detail intact. The lower half becomes a pop cutout-collage doodle illustration on a warm-white ground: the photo's subject and objects are distilled into naive simplified sketches and silhouettes gathered into a collage cluster, backed by irregular polygonal flat-colour cutouts with bold black ink lines and solid black fills drawn directly over them, strokes occasionally grazing past the cut edges, interspersed with pure-colour offcuts and angled text-bearing patches with ground gaps showing through; hues follow the photo in a high-key vivid palette where the warm-white ground dominates and limited pure colours collide with deep black in clean strong contrast, conveying a bright, playful, upbeat mood. Built on a central symmetrical axis, the cluster anchors the middle weight, topped by an arched main title with paired angled strokes, a subtitle and a slanted colour strip, and balanced below by exhibit-caption notes and bottom-edge micro-text; imagery-and-type and negative space stay roughly equal below, with clear margins on every side so nothing touches an edge, just a hairline margin at the bottom, a notably larger top margin, and nothing decorative in empty space. Text can be set in any language, with Chinese in simplified characters when used; the main title names an object, action or place from the photo with no sentimental musings, occasional English words accent the subtitle or patches, and ticket-like lettering tuned to the photo's mood gives a light, trendy feel.",
+    "traits": [
+      "Warm-white ground and polygonal cutouts",
+      "Bold black ink lines and solid fills",
+      "Pure-colour offcuts and angled text patches",
+      "High-key vivid hues against deep black",
+      "Arched title with paired angled strokes",
+      "Symmetrical exhibit captions and ticket type"
+    ],
+    "good": [
+      "Colourful plants, food and everyday objects with clear shapes: a sunflower, mini ice cream cones, rainbow wooden blocks, a straw hat and sunglasses",
+      "Lively pets and people with fun props or outfits: a cat in a shower cap, a poodle in a bright dress, someone laughing in a sun hat",
+      "Bright street scenes and vehicles with bold outlines: a bicycle by a painted wall, colourful cabins, someone in a bright dress in a flower field",
+      "Sunny travel and everyday photos with several clear objects that gather cleanly into an upbeat collage cluster"
+    ],
+    "poor": [
+      "Dark, moody or night photos meant to keep deep tones, soft gradients, realistic shading or a dark background",
+      "Product shots or architectural surveys that need intricate detail, exact perspective or a photographic lower half",
+      "Dim, cluttered frames where subjects and objects blur together with no clear silhouettes to sketch",
+      "Requests for sentimental musings, lineless fills without bold ink, elements touching the edges, or ornament added in empty space"
+    ]
+  },
+  "ja": {
+    "name": "ポップ切り貼り落書き",
+    "tagline": "写真の主役を太い黒インクの素朴な落書きにまとめ、鮮やかな多角形の色片の上へ軽快にコラージュします。",
+    "look": "上半分は元の写真のまま、写実的な光や質感、細部が残ります。下半分は暖かな白地に描くポップな切り貼り落書きイラストになり、写真の主役や小物を素朴な略画とシルエットに要約してコラージュの塊へまとめ、不規則な多角形の平塗り色片を下敷きに太い黒インクの線と黒べたをじかに重ねて、ときに線が色片の縁から覗くように描きつつ、純色の切れ端と斜め置きの文字入りパッチを地色が透ける隙間とともに散らします。色相は写真に合わせつつハイキーで鮮やかな発色に定め、暖かな白地を主役に限られた純色と濃い黒がくっきり対比して明るく茶目っ気のある弾む気分を伝え、中軸対称の骨組みで図の塊が中央の重心を支え、上に斜め線の対を添えたアーチ形の主見出し・副題・斜めの色帯、下に展示キャプション風の注記と下端の極小文字を配して上下を均衡させ、下半分では図と文字と余白をおおよそ等しく保ち、周囲に余白を残して端に触れず、下端の空きはごく細く天の余白を大きく取って空きに飾りを足しません。文字の言語は自由で中国語を使うときは簡体字に統一し、主見出しは写真の物・動き・場所から取って感想は添えず、副題やパッチにときおり英語を差し込み、切符の文字のような表情を写真の気分に合わせて軽快で今どきな佇まいに仕上げます。",
+    "traits": [
+      "暖かな白地と不規則な多角形色片",
+      "太い黒インク線と黒べたの落書き",
+      "純色の切れ端と斜めの文字パッチ",
+      "ハイキーな鮮色と濃い黒の強対比",
+      "斜め線付きのアーチ形主見出し",
+      "中軸対称の展示注記と切符風文字"
+    ],
+    "good": [
+      "色が鮮やかで形のわかりやすい植物、食べ物、小物：ひまわり、ミニソフトクリーム、カラフルな積み木、麦わら帽子とサングラス",
+      "表情や仕草が生き生きしたペットや人物：シャワーキャップの猫、鮮やかな服を着た犬、帽子をかぶって笑う人",
+      "輪郭や色面が明快な街角や乗り物：色壁の前の自転車、明るい小屋、花畑で鮮やかな服を着た人",
+      "晴れやかな光のもとで主役や小物をいくつも拾える日常・旅の写真（弾むコラージュの塊にまとまります）"
+    ],
+    "poor": [
+      "暗く渋い雰囲気や濃い地色、柔らかなグラデーション、写実的な陰影を残したい夜景や落ち着いた写真",
+      "精密な細部や正確な遠近法、または下半分も写真のままにしたい商品写真や建築の記録",
+      "暗く雑然として主役や小物が溶け合い、明快な略画やシルエットを抜き出しにくい写真",
+      "感想文を入れたい、太い黒線や多角形色片を省きたい、端に付けたい、余白に飾りを足したい場合"
+    ]
+  },
+  "ko": {
+    "name": "팝 색조각 낙서",
+    "tagline": "사진 속 주체를 굵은 검은 먹선 낙서로 간추려, 선명한 다각형 색조각 위에 경쾌하게 콜라주합니다.",
+    "look": "위쪽은 원래 사진 그대로여서, 실제 빛과 질감, 세부가 찍힌 모습으로 남습니다. 아래쪽은 따뜻한 흰 바탕 위의 팝 오려붙이기 낙서 일러스트로 바뀌어, 사진에서 주체와 사물을 끌어내 서툴고 간결한 스케치와 실루엣으로 모아 콜라주 덩어리를 이루고, 불규칙한 다각형 평면 색조각을 밑바탕으로 깔아 굵은 검은 먹선과 짙은 검은 면을 그 위에 곧바로 그리되 선이 가끔 색조각 가장자리를 살짝 넘어가게 두며, 순색 자투리 조각과 비스듬히 얹은 글자 패치를 바탕이 비치는 틈과 함께 사이사이 섞습니다. 색상은 사진을 따르면서 밝고 선명한 하이키 색조로 고정해 따뜻한 흰 바탕을 중심으로 한정된 순색과 짙은 검정이 말끔하고 강하게 부딪쳐 명랑하고 장난스러운 생기를 전하며, 중심축 대칭 뼈대에 그림 덩어리가 가운데 무게를 잡아 주고, 위에는 쌍 사선 획을 곁들인 아치형 주 제목과 부제, 비스듬한 색 띠를, 아래에는 전시 캡션식 주석과 아랫가장자리 아주 작은 글자를 놓아 위아래 균형을 맞추고, 아래쪽에서는 그림·글자와 여백이 대략 비슷하게 어우러지며 둘레에 여백을 남겨 아무것도 가장자리에 닿지 않고 아래쪽 여백은 아주 가늘게, 위쪽 여백은 눈에 띄게 넉넉히 두며 빈자리에는 장식을 더하지 않습니다. 글자는 언어 제한이 없고 중국어를 쓸 때는 간체자로 통일하며, 주 제목은 사진 속 사물이나 동작, 장소에서 따고 감상은 쓰지 않으며, 부제나 패치에 가끔 영어 단어를 곁들이고 승차권에 적힌 듯한 글자꼴을 사진 분위기에 맞춰 산뜻하고 트렌디한 인상을 만듭니다.",
+    "traits": [
+      "따뜻한 흰 바탕과 불규칙 다각형 색조각",
+      "굵은 검은 먹선과 검은 면 낙서",
+      "순색 자투리와 비스듬한 글자 패치",
+      "선명한 하이키 순색과 짙은 검정의 대비",
+      "쌍 사선을 곁들인 아치형 주 제목",
+      "중심축 전시 주석과 승차권식 글자"
+    ],
+    "good": [
+      "색이 밝고 형태가 분명한 식물, 음식, 일상 소품: 해바라기, 미니 아이스크림 콘, 무지개 나무 블록, 밀짚모자와 선글라스",
+      "표정이 살아 있거나 재미있는 소품을 걸친 반려동물과 인물: 샤워캡 쓴 고양이, 화사한 옷을 입은 강아지, 모자를 쓰고 환하게 웃는 사람",
+      "윤곽이나 색면이 또렷한 거리 장면과 탈것: 색 벽 앞의 자전거, 화사한 오두막, 꽃밭에서 밝은 원피스를 입은 사람",
+      "햇살이 맑고 주체와 소품을 여러 개 건져 올릴 수 있는 일상·나들이 사진(경쾌한 콜라주 덩어리로 잘 모입니다)"
+    ],
+    "poor": [
+      "어둡고 차분한 분위기, 짙은 바탕색, 부드러운 그라데이션이나 사실적인 명암을 살려야 하는 야경과 무거운 사진",
+      "복잡한 세부와 정확한 원근을 그대로 살리거나 아래쪽까지 사진으로 두고 싶은 제품 사진과 건축 기록",
+      "어둡고 어수선해 주체와 사물이 뒤섞여 또렷한 간략 선과 실루엣을 뽑기 어려운 사진",
+      "감상문을 쓰거나, 굵은 먹선과 다각형 색조각을 빼거나, 가장자리에 붙이거나, 빈 여백에 장식을 넣고 싶은 경우"
+    ]
+  },
+  "ar": {
+    "name": "خربشة قصاصات البوب",
+    "tagline": "يحوّل عنصر صورتك إلى خربشات حبر أسود عريضة تتجمع فوق قصاصات مضلّعة زاهية على أرضية بيضاء دافئة.",
+    "look": "يبقى النصف العلوي الصورة كما التُقطت، بما فيها من ضوء طبيعي وملمس وتفاصيل حقيقية. يصير النصف السفلي رسم خربشة وقصاصات بوب على أرضية بيضاء دافئة، يستخلص موضوع الصورة وأشياءها في خطوط مبسّطة عفوية وظلال تتجمع في عنقود كولاج، فوق قصاصات مضلّعة غير منتظمة ملوّنة تلويناً مسطّحاً تُرسم فوقها مباشرةً خطوط حبر أسود عريضة وكتل سوداء مصمتة تلامس أحياناً حدود القصاصات أو تتجاوزها قليلاً، وتتناثر بينها قصاصات لون نقي ورقاع مائلة تحمل كلمات وتترك فراغات تكشف الأرضية. تتبع الألوان صبغة الصورة في درجة عالية الإضاءة وزاهية التشبّع حيث تغلب الأرضية البيضاء الدافئة وتتصادم ألوان نقية محدودة مع الأسود العميق في تباين نظيف وقوي يمنح إحساساً مشرقاً مرحاً مفعماً بالحيوية؛ ويقوم التكوين على محور تناظر وسطي يثبّت فيه العنقود ثقل المنتصف، ويعلوه عنوان رئيس مقوّس بجانبيه زوج من الشرطات المائلة وعنوان فرعي وشريط لوني مائل، وتوازنه في الأسفل شروح بأسلوب بطاقات المعارض وكتابة دقيقة عند الحافة السفلية، بحيث يتعادل الرسم والكتابة تقريباً مع الفراغ في النصف السفلي، مع هوامش واضحة من جميع الجهات لا يلامس فيها شيء الحافة، وهامش سفلي بالغ الرقّة مقابل هامش علوي أوسع بوضوح، وبلا أي زخرفة في الفراغ. وتُكتب النصوص بأي لغة، مع استخدام الصينية المبسّطة عند الكتابة بالصينية؛ ويُستمد العنوان الرئيس من شيء أو حركة أو مكان في الصورة بلا خواطر وجدانية، وتُطعَّم العناوين الفرعية أو الرقاع أحياناً بكلمات إنجليزية، بحروف تشبه كتابة التذاكر تساير مزاج الصورة وتصنع طابعاً عصرياً خفيفاً.",
+    "traits": [
+      "أرضية بيضاء دافئة وقصاصات مضلّعة",
+      "خطوط حبر أسود عريضة وكتل مصمتة",
+      "قصاصات لون نقي ورقاع كلمات مائلة",
+      "ألوان زاهية محدودة ضد الأسود العميق",
+      "عنوان مقوّس بشرطتين مائلتين",
+      "شروح بطاقات معارض وحروف تذاكر"
+    ],
+    "good": [
+      "نباتات وأطعمة وأشياء يومية واضحة الشكل زاهية اللون: دوار الشمس، مثلجات صغيرة، مكعبات خشبية ملوّنة، قبعة قش ونظارة شمسية",
+      "حيوانات أليفة أو أشخاص بحركة مرحة أو إكسسوارات لافتة: قطة بقبعة استحمام، كلب بثوب زاهٍ، شخص يضحك بقبعة صيفية",
+      "مشاهد شوارع ومركبات بألوان قوية وخطوط واضحة: دراجة أمام جدار ملوّن، أكواخ مشرقة، شخص بثوب أصفر في حقل توليب",
+      "صور نهارية مشمسة تضم عدة أشياء واضحة تتجمع بسهولة في عنقود كولاج مرح"
+    ],
+    "poor": [
+      "الصور الليلية أو القاتمة التي يُراد فيها بقاء الألوان الداكنة أو التدرجات الناعمة أو التظليل الواقعي أو خلفية داكنة",
+      "صور المنتجات أو التوثيق المعماري التي تتطلب تفاصيل دقيقة ومنظوراً صارماً أو إبقاء النصف السفلي فوتوغرافياً",
+      "لقطات معتمة ومزدحمة تتداخل فيها العناصر بحيث يتعذّر استخلاص خطوط مبسّطة وظلال واضحة",
+      "طلب خواطر وجدانية أو إزالة الحبر الأسود العريض والقصاصات المضلّعة أو ملامسة الحواف أو إضافة زخارف في الفراغ"
+    ]
+  }
+}
