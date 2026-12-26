@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 511｜Pop Cutout Doodle: keeps the photograph and redraws its subject and objects as a pop cutout-collage doodle on a warm-white ground. Naive sketches and silhouettes cluster in bold black ink lines and solid fills over irregular polygonal flat-colour cutouts, with strokes grazing edges, colour offcuts and angled text patches showing gaps. Vivid high-key photo hues collide with deep black over dominant warm white, centred under an arched title with paired strokes, subtitle and slanted strip, balanced below by exhibit notes and bottom micro-text, with clear margins and ticket-like type in any language (simplified Chinese when used). Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-511 or asks for a pop cutout doodle or bold-ink collage from a photo.",
-  "short_description": "波普色片涂鸦：把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇",
+  "short_description": "鲜亮多边形·波普剪贴画·快闪纪念券：把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇",
   "zh-CN": {
-    "name": "波普色片涂鸦",
+    "name": "鲜亮多边形·波普剪贴画·快闪纪念券",
+    "old_name": "波普色片涂鸦",
+    "open": "平常的花果点心，下半截全变成粗黑线卡通画，背后垫着鲜亮色片，顶上挂着弧形大字。",
+    "points": [
+      {
+        "title": "红花探出了蓝片边",
+        "text": "红花田那张排得很对称，左右两朵高杆红花偏把花头探出了蓝片边，外头还散着几块红黄小碎片。花和碎片往外一冒，版面就不僵，花丛像要蹦出来。",
+        "sample": "sample-01.png"
+      },
+      {
+        "title": "几笔把果尖画成笑脸",
+        "text": "枝头柠檬那张，最大那颗的右侧原本是凸出的果尖。粗黑线在那儿添上一道大弯弧，旁边再点几小笔，就成了笑脸。水果一下子变成卡通公仔，带出股玩闹劲。",
+        "sample": "sample-02.png"
+      }
+    ],
+    "trick": "背景别铺满，垫几块不规则色片就行。粗黑线主体探出片边，四周透出暖白底，热闹又不堵。挪去画橘猫也行，身后垫黄蓝色片，把尾巴伸到外头。",
+    "trick_prompt": "暖白底波普剪贴涂鸦，粗黑墨线勾简笔主体，背后垫原图取色的不规则平涂色片，局部探出片边，旁衬碎色块与斜贴字条。",
+    "when": "颜色鲜亮、物件清楚的生活照：一盒甜甜圈、枝头的水果，或者草地野餐。",
     "tagline": "把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇。",
     "look": "上半保留原照片的真实摄影风貌，主体、物件和现场光影都按拍摄时的样子留着。下半换成暖白底色上的波普剪贴涂鸦插画：从照片里提炼出主体和物件，概括成稚拙简笔和剪影聚成拼贴簇，用不规则多边形平涂色片托底，直接在色片上画粗黑墨线和实黑块，笔触偶尔探出色片边缘，并穿插纯色碎切与斜置嵌字贴片、透出底色留隙；色相随照片变化，锁定高调鲜亮基调，以暖白底色为主，有限纯色撞浓黑形成洁净强对比，透出明快俏皮的雀跃感。构图沿中轴对称展开，图簇居中压住重心，上方排弧形主标题配双斜撇、副标与斜切色带，下方用展签注释与底边微字呼应，上下均衡；下半图文与留白大致相当，四周留出清楚页边距、不碰画边，下边只留极窄边隙，天头明显更大，空白处不添装饰。文字不限语种，用到中文时一律写简体，主标题取照片里的物件、动作或地点、不写感悟，副标和贴片上偶衬英文词，字样像票券上的字、跟着照片情绪走，透出轻快的潮流气息。",
     "traits": [

@@ -1,4 +1,4 @@
 interface:
   display_name: "XXD Panel 511"
-  short_description: "波普色片涂鸦：把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇"
+  short_description: "鲜亮多边形·波普剪贴画·快闪纪念券：把照片主体画成粗黑墨线简笔，垫在不规则平涂色片上聚成明快拼贴簇"
   default_prompt: "Use $xxd-panel-511 to turn my photo into Pop Cutout Doodle artwork."
